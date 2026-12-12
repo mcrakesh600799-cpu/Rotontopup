@@ -5,5 +5,7 @@
   "quick": null,
   "images": null,
   "prod": null,
-  "texts": null
+  "texts": {
+    "siteName": "ROTON"
+  }
 }
